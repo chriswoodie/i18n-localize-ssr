@@ -7,6 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "run:ssr:ssr-test": "ng build && node dist/ssr-test/server/server.mjs",
     "serve:ssr:ssr-test": "node dist/ssr-test/server/server.mjs"
   },
   "prettier": {

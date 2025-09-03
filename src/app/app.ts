@@ -1,20 +1,15 @@
-import { Component, inject, OnInit } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { AppService } from './app.service';
+import { Component, OnInit } from '@angular/core';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App implements OnInit {
-  protected readonly appService = inject(AppService);
 
   ngOnInit() {
     
-    this.appService.getData().subscribe((data) => {
-      // console.log(data);
-    });
   }
 }

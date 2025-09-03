@@ -1,0 +1,12 @@
+<div style="margin-bottom: 20px;">I am on page: {{ router.url }}</div>
+
+@if (router.url === '/foo') {
+
+    @defer (hydrate on idle) {
+        <app-dynamic-text style="display: block;" />
+    }
+
+    @defer (hydrate never) {
+        <app-static-text style="display: block;" />
+    }
+}
